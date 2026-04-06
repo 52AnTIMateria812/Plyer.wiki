@@ -2,7 +2,7 @@
 
 **Модуль 1. Контекст и предпосылки**
 #### 1. [Ограничение стандартного Python](https://github.com/52AnTIMateria812/Plyer/wiki/Ограничение-стандартного-Python)
-#### 2. [Решения от Plyer](https://github.com/52AnTIMateria812/Plyer/wiki/-Решения-от-Plyer)
+#### 2. [Решения от Plyer](https://github.com/52AnTIMateria812/Plyer/wiki/Решения-от-Plyer)
 #### 3. [«Инженерная грамотность» в контексте plyer](https://github.com/52AnTIMateria812/Plyer/wiki/«Инженерная-грамотность»-в-контексте-plyer)
 #### 4. [Примеры применения в реальных проектах](https://github.com/52AnTIMateria812/Plyer/wiki/Примеры-применения-в-реальных-проектах)
 
